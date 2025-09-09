@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sua Plataforma Inovadora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-logo">
+                <a href="#"><img src="img/gvn logo.png" alt="Logo da Empresa" class="logo-img"></a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#">Sobre</a></li>
+                <li><a href="#">Área do parceiro</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Carreira</a></li>
+            </ul>
+            <a href="#" class="nav-button">SEJA PARCEIRO</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="carousel-container">
+            <div class="carousel-slide">
+                <img src="Cartão Consignado/Cartão Consignado - Azul.png" alt="Propaganda 1">
+                <img src="Cartão Consignado/Cartão Consignado - Azul.png" alt="Propaganda 2">
+                <img src="Cartão Consignado/Cartão Consignado - Azul.png" alt="Propaganda 3">
+            </div>
+            <button class="carousel-btn prev">&#10094;</button>
+            <button class="carousel-btn next">&#10095;</button>
+        </section>
+
+        <section class="chat-section">
+            <h2>Experimente nossa Inteligência Artificial</h2>
+            <div class="chat-wrapper">
+                <div class="chat-messages">
+                    <div class="message ai-message">
+                        <p>Olá! Sou sua assistente virtual. Digite sua dúvida ou clique no botão de opções para escolher
+                            um tópico.</p>
+                    </div>
+                </div>
+                <div class="chat-input-area">
+                    <button id="openTopicsModalBtn" title="Escolher um tópico">
+                        <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 0 24 24" width="24px"
+                            fill="#FFFFFF">
+                            <path d="M0 0h24v24H0V0z" fill="none" />
+                            <path
+                                d="M12 8c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm0 2c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm0 6c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z" />
+                        </svg>
+                    </button>
+                    <input type="text" id="userInput" placeholder="Digite sua ideia aqui...">
+                    <button id="sendBtn">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="24"
+                            height="24">
+                            <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <div id="topicsModal" class="modal-overlay">
+            <div class="modal-content">
+                <button id="closeModalBtn" class="close-modal">&times;</button>
+                <h2>Escolha um Tópico</h2>
+                <div class="topic-list">
+                    <button class="topic-option-btn">2025 - 13º Salário</button>
+                    <button class="topic-option-btn">2025 - Aumento Salarial</button>
+                    <button class="topic-option-btn">2025 - CLT</button>
+                    <button class="topic-option-btn">2025 - Servidores Estaduais e Municipais</button>
+                    <button class="topic-option-btn">Cartão Consignado</button>
+                    <button class="topic-option-btn">Crédito Pessoal</button>
+                    <button class="topic-option-btn">Dia Mundial do Sorriso</button>
+                    <button class="topic-option-btn">Dia do Consumidor</button>
+                    <button class="topic-option-btn">FGTS - Aproveite o seu saldo</button>
+                    <button class="topic-option-btn">FGTS - Carnaval</button>
+                    <button class="topic-option-btn">FGTS - Finalização de Venda + Indique e Ganhe</button>
+                    <button class="topic-option-btn">FGTS - Indique e Ganhe</button>
+                    <button class="topic-option-btn">FGTS - Indique e Ganhe - Passo a Passo</button>
+                    <button class="topic-option-btn">FGTS - Indique e Ganhe 2</button>
+                    <button class="topic-option-btn">FGTS - Já sacou o seu FGTS</button>
+                    <button class="topic-option-btn">FGTS - Lucro</button>
+                    <button class="topic-option-btn">FGTS - Saldo Atualizado</button>
+                    <button class="topic-option-btn">FGTS - São João</button>
+                    <button class="topic-option-btn">FGTS - Seu saldo foi atualizado</button>
+                    <button class="topic-option-btn">INSS</button>
+                    <button class="topic-option-btn">Margem</button>
+                    <button class="topic-option-btn">Nova pasta</button>
+                    <button class="topic-option-btn">Páscoa</button>
+                    <button class="topic-option-btn">Portabilidade</button>
+                    <button class="topic-option-btn">Treinamento BMG</button>
+                </div>
+            </div>
+        </div>
+
+        <section class="cards-container">
+            <h2>Soluções criadas para você</h2>
+            <div class="card-grid">
+                <div class="card">
+                    <img src="Cartão Consignado/Cartão Consignado - Amarelo.png" alt="Imagem do Card 1">
+                    <h3>Inovação Rápida</h3>
+                    <p>Crie e valide suas ideias em tempo recorde com nossas ferramentas inteligentes.</p>
+                    <button class="card-btn">Personalize</button>
+                </div>
+                <div class="card">
+                    <img src="Cartão Consignado/Cartão Consignado - Amarelo.png" alt="Imagem do Card 2">
+                    <h3>Análise de Dados</h3>
+                    <p>Transforme dados brutos em insights poderosos para o seu negócio crescer.</p>
+                    <button class="card-btn">Personalize</button>
+                </div>
+                <div class="card">
+                    <img src="Cartão Consignado/Cartão Consignado - Amarelo.png" alt="Imagem do Card 3">
+                    <h3>Automação de Processos</h3>
+                    <p>Deixe o trabalho repetitivo com a gente e foque no que realmente importa.</p>
+                    <button class="card-btn">Personalize</button>
+                </div>
+                <div class="card">
+                    <img src="Cartão Consignado/Cartão Consignado - Amarelo.png" alt="Imagem do Card 4">
+                    <h3>Marketing Inteligente</h3>
+                    <p>Alcance o público certo com campanhas otimizadas por nossa IA.</p>
+                    <button class="card-btn">Personalize</button>
+                </div>
+                <div class="card">
+                    <img src="Cartão Consignado/Cartão Consignado - Amarelo.png" alt="Imagem do Card 5">
+                    <h3>Logística Eficiente</h3>
+                    <p>Otimize suas rotas e entregas, economizando tempo e dinheiro.</p>
+                    <button class="card-btn">Personalize</button>
+                </div>
+                <div class="card">
+                    <img src="Cartão Consignado/Cartão Consignado - Amarelo.png" alt="Imagem do Card 6">
+                    <h3>Atendimento ao Cliente</h3>
+                    <p>Ofereça um suporte incrível 24/7 com nossos chatbots humanizados.</p>
+                    <button class="card-btn">Personalize</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="personalizeModal" class="modal-overlay">
+        <div class="modal-content">
+            <button id="closePersonalizeModalBtn" class="close-modal">&times;</button>
+            <h2>Personalize sua Solução</h2>
+
+            <img id="modalPreviewImage" src="" alt="Preview da Imagem" class="modal-image-preview">
+
+            <div class="modal-form">
+                <label for="customText">Adicione uma observação:</label>
+                <textarea id="customText" rows="4"
+                    placeholder="Ex: Gostaria de focar em marketing para pequenas empresas..."></textarea>
+
+                <label for="colorPickerInput">Escolha uma cor para o botão:</label>
+                <div class="color-picker-wrapper">
+                    <input type="color" id="colorPickerInput" value="#007BFF">
+                    <span>Clique para selecionar a cor</span>
+                </div>
+
+                <div class="modal-actions">
+                    <button class="modal-btn secondary" id="cancelBtn">Cancelar</button>
+                    <button class="modal-btn primary" id="saveBtn">Salvar Alterações</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
